@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title id="pageTitle">Will You Be My Valentine? 💝</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+    <h1 id="questionText"></h1>
+
+    <div id="buttons">
+        <button id="yesBtn"></button>
+        <button id="noBtn"></button>
+    </div>
+
+    <div id="loveMeter" class="hidden">
+        <h2 id="loveText"></h2>
+        <button id="increaseLove"></button>
+    </div>
+
+    <div id="celebration" class="hidden">
+        <h1 id="celebrationTitle"></h1>
+        <p id="celebrationMessage"></p>
+        <div id="celebrationEmojis"></div>
+    </div>
+
+    <button id="musicBtn" class="music-btn hidden"></button>
+</div>
+
+<audio id="bgMusic" loop></audio>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow: hidden;
+    background: linear-gradient(45deg, var(--bgStart), var(--bgEnd));
+}
+
+.container {
+    position: relative;
+    top: 30vh;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: var(--btnBg);
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: var(--btnHover);
+}
+
+.hidden {
+    display: none;
+}
+
+.background span {
+    position: absolute;
+    font-size: 24px;
+    animation: float linear infinite;
+}
+
+@keyframes float {
+    from { transform: translateY(100vh); }
+    to { transform: translateY(-10vh); }
+}
